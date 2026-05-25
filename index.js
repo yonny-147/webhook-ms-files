@@ -16,8 +16,8 @@ app.post('/sns-webhook', async (req, res) => {
     // Preproduccion  
     //'https://recaudo-ms-files.epayco.io/auto-processing-invoices';
     // Green
-    'https://recaudo-ms-files-green.epayco.co/auto-processing-invoices'
-     // 'https://eks-rest-recaudo-service.epayco.io/api/recaudo/proyecto/start-auto-processing'
+    //'https://recaudo-ms-files-green.epayco.co/auto-processing-invoices'
+    'https://eks-rest-recaudo-service.epayco.io/api/recaudo/proyecto/start-auto-processing'
 
     const rawBuf = req.body;
     if (!rawBuf || !Buffer.isBuffer(rawBuf) || rawBuf.length === 0) {
